@@ -11,9 +11,9 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Configuration
-MC_ENDPOINT = "https://bmc-981304591036-k5o7gj76-dot-me-central2.backupdr.googleusercontent.com/actifio"
-DISKPOOL_ID = "15915"
-APPLIANCE_NAME = "backup-management-40458"  # Extract from your output
+MC_ENDPOINT = ""
+DISKPOOL_ID = ""
+APPLIANCE_NAME = ""  # Extract from your output
 
 def get_bearer_token():
     """Generate Bearer token using default credentials"""
